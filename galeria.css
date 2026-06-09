@@ -1,0 +1,31 @@
+.cuadricula-galeria {
+    display: flex;
+    gap: 20px;
+}
+
+.item-galeria {
+    border: 1px solid gray;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
+
+.item-galeria img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.item-galeria:hover img {
+    transform: scale(1.1);
+}
+
+figcaption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
